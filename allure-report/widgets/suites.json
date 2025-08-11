@@ -1,0 +1,1 @@
+{"total":2,"items":[{"uid":"579dfd5dc0fd4c4c46c21a3580d59b68","name":"networkTest.spec.js","statistic":{"failed":0,"broken":0,"skipped":0,"passed":1,"unknown":0,"total":1}},{"uid":"8db7b9de7310f4f5446dcf28adeb251b","name":"endToEndEcommerceTests.spec.js","statistic":{"failed":0,"broken":0,"skipped":0,"passed":1,"unknown":0,"total":1}}]}

@@ -1,0 +1,31 @@
+Cart Label Text: 
+Cart Count: 0
+cart is empty
+[
+  'Iphone$ 11500 View Add To Cart',
+  'Mac$ 11500 View Add To Cart',
+  'Mac$ 11500 View Add To Cart',
+  'Mac$ 11500 View Add To Cart',
+  'Mac$ 11500 View Add To Cart',
+  'ZARA COAT 3$ 31500 View Add To Cart',
+  'ADIDAS ORIGINAL$ 31500 View Add To Cart',
+  'IPHONE 13 PRO$ 231500 View Add To Cart'
+]
+8
+Iphone
+Mac
+Mac
+Mac
+Mac
+ZARA COAT 3
+ADIDAS ORIGINAL
+IPHONE 13 PRO
+NaN is added to cart
+item is visible on the checkout page
+India is selected
+ | 68620f45129e250258c08e27 | 
+68620f45129e250258c08e27
+number of rows of orders: 7
+68620f45129e250258c08e27
+Order is available in order history
+final order id '68620f45129e250258c08e27' is visible on the order summary page

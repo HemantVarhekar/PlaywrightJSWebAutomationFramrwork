@@ -1,0 +1,17 @@
+This will run once before all tests
+{
+  token: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2Nzk1ZGI5Y2UyYjU0NDNiMWYzNmQ5OGMiLCJ1c2VyRW1haWwiOiJ2YXJoZWthcmhlbWFudDIwMTVAZ21haWwuY29tIiwidXNlck1vYmlsZSI6OTk3MDY0MjkwMiwidXNlclJvbGUiOiJjdXN0b21lciIsImlhdCI6MTc1MTI2MTY0OCwiZXhwIjoxNzgyODE5MjQ4fQ.Y0J26MHVPQNs_loladExgEnDGuMe1yutItj4mLclPTg',
+  userId: '6795db9ce2b5443b1f36d98c',
+  message: 'Login Successfully'
+}
+Token is eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2Nzk1ZGI5Y2UyYjU0NDNiMWYzNmQ5OGMiLCJ1c2VyRW1haWwiOiJ2YXJoZWthcmhlbWFudDIwMTVAZ21haWwuY29tIiwidXNlck1vYmlsZSI6OTk3MDY0MjkwMiwidXNlclJvbGUiOiJjdXN0b21lciIsImlhdCI6MTc1MTI2MTY0OCwiZXhwIjoxNzgyODE5MjQ4fQ.Y0J26MHVPQNs_loladExgEnDGuMe1yutItj4mLclPTg
+{
+  orders: [ '686221d0129e250258c0b195' ],
+  productOrderId: [ '67962a32e2b5443b1f37537a' ],
+  message: 'Order Placed Successfully'
+}
+Order ID is 686221d0129e250258c0b195
+number of rows of orders: 7
+686221d0129e250258c0b195
+Order is available in order history
+final order id '686221d0129e250258c0b195' is visible on the order summary page

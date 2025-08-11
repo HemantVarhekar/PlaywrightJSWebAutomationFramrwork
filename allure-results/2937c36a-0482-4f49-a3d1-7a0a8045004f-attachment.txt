@@ -1,0 +1,14 @@
+This will run once before all tests
+{
+  token: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2Nzk1ZGI5Y2UyYjU0NDNiMWYzNmQ5OGMiLCJ1c2VyRW1haWwiOiJ2YXJoZWthcmhlbWFudDIwMTVAZ21haWwuY29tIiwidXNlck1vYmlsZSI6OTk3MDY0MjkwMiwidXNlclJvbGUiOiJjdXN0b21lciIsImlhdCI6MTc1MTI1Njg4OSwiZXhwIjoxNzgyODE0NDg5fQ._CcR_3zL0biGAHlI_CdwlCDAsofC4IR4DpKBhLMdNQg',
+  userId: '6795db9ce2b5443b1f36d98c',
+  message: 'Login Successfully'
+}
+Token is eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2Nzk1ZGI5Y2UyYjU0NDNiMWYzNmQ5OGMiLCJ1c2VyRW1haWwiOiJ2YXJoZWthcmhlbWFudDIwMTVAZ21haWwuY29tIiwidXNlck1vYmlsZSI6OTk3MDY0MjkwMiwidXNlclJvbGUiOiJjdXN0b21lciIsImlhdCI6MTc1MTI1Njg4OSwiZXhwIjoxNzgyODE0NDg5fQ._CcR_3zL0biGAHlI_CdwlCDAsofC4IR4DpKBhLMdNQg
+{
+  orders: [ '68620f39129e250258c08df2' ],
+  productOrderId: [ '67962a32e2b5443b1f37537a' ],
+  message: 'Order Placed Successfully'
+}
+Order ID is 68620f39129e250258c08df2
+ You have No Orders to show at this time. Please Visit Back Us 

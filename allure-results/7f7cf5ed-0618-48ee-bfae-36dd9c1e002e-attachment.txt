@@ -1,0 +1,34 @@
+This will run once before all tests
+Storage state saved to state.json
+New context created with storage state
+Cart Label Text: 
+Cart Count: 0
+cart is empty
+[
+  'Iphone$ 11500 View Add To Cart',
+  'Mac$ 11500 View Add To Cart',
+  'Mac$ 11500 View Add To Cart',
+  'Mac$ 11500 View Add To Cart',
+  'Mac$ 11500 View Add To Cart',
+  'ZARA COAT 3$ 31500 View Add To Cart',
+  'ADIDAS ORIGINAL$ 31500 View Add To Cart',
+  'IPHONE 13 PRO$ 231500 View Add To Cart'
+]
+8
+Iphone
+Mac
+Mac
+Mac
+Mac
+ZARA COAT 3
+ADIDAS ORIGINAL
+IPHONE 13 PRO
+NaN is added to cart
+item is visible on the checkout page
+India is selected
+ | 68621518129e250258c09980 | 
+68621518129e250258c09980
+number of rows of orders: 7
+68621518129e250258c09980
+Order is available in order history
+final order id '68621518129e250258c09980' is visible on the order summary page
